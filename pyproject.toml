@@ -1,0 +1,24 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "tcpwave-sdk"
+version = "0.1.0"
+description = "Official Python SDK for the TCPWave DDI (DNS, DHCP, IPAM) & ADC REST API"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "TCPWave" }]
+requires-python = ">=3.9"
+dependencies = ["requests>=2.28"]
+keywords = ["tcpwave", "ddi", "dns", "dhcp", "ipam", "network-automation"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: System Administrators",
+  "Topic :: System :: Networking",
+  "Programming Language :: Python :: 3",
+]
+
+[project.urls]
+Homepage = "https://www.tcpwave.com"
+Documentation = "https://tcpwave-www.vercel.app/developers"
